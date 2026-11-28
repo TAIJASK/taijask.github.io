@@ -42,3 +42,39 @@
   /* exp-dates-col */
   #experience ol>li.grid{grid-template-columns:13.5rem 1fr}
 }
+
+/* nav-buttons: header, nav and mobile menu links styled as consistent buttons */
+header nav a[href],
+a.text-base.text-teal[href="/research/"]{
+  display:inline-flex;align-items:center;justify-content:center;
+  box-sizing:border-box;min-height:2.75rem;padding:0 1rem;
+  border:1px solid #d6d0c4;border-radius:.375rem;
+  background:#f7f6f3;color:#1c2430;
+  font-size:1rem;line-height:1.25;font-weight:500;text-decoration:none;white-space:nowrap;
+  transition:background-color .15s,border-color .15s,color .15s;
+}
+header nav a[href]:hover,
+a.text-base.text-teal[href="/research/"]:hover{
+  background:#eaeef3;border-color:#1e3a5f;color:#1e3a5f;
+}
+header nav a[href]:focus-visible,
+header button[aria-controls]:focus-visible,
+a.text-base.text-teal[href="/research/"]:focus-visible{
+  outline:2px solid #1e3a5f;outline-offset:2px;
+}
+header nav a[href][aria-current="page"]{
+  background:#1e3a5f;border-color:#1e3a5f;color:#fff;
+}
+header nav a[href][aria-current="page"]:hover{
+  background:#152a45;border-color:#152a45;color:#fff;
+}
+a.text-base.text-teal[href="/research/"]{color:#1e3a5f;background:#fff}
+header nav[aria-label="Primary"]{gap:.5rem}
+header button[aria-controls]{
+  border-radius:.375rem;border-color:#d6d0c4;background:#f7f6f3;
+  transition:background-color .15s,border-color .15s;
+}
+header button[aria-controls]:hover{background:#eaeef3;border-color:#1e3a5f}
+header nav#mobile-nav{padding-top:1rem;padding-bottom:1.25rem}
+header nav#mobile-nav ul{gap:.625rem}
+header nav#mobile-nav a[href]{display:flex;width:100%}
