@@ -253,18 +253,21 @@ section { padding: 3.4rem 0; }
 .lang-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1.5rem; list-style: none; padding: 0; margin: 0; }
 .lang-list li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding: 0.45rem 0; }
 .lang-list strong { font-weight: 600; }
-.page-hero { padding: 3rem 0 1rem; }
+.page-hero { padding: 1.6rem 0 0.8rem; }
 
 @media (max-width: 900px) {
   .hero, .skill-grid, .type-grid, .method-grid, .resume-cols, .edu-grid, .two-col { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .hero { padding-top: 2.2rem; }
   .hero-photo { justify-self: start; width: min(100%, 320px); }
+  .avatar { width: 80px; height: 80px; }
+  .intro { padding-top: 0.9rem; }
 }
 @media (max-width: 560px) {
   .gallery { grid-template-columns: 1fr; }
   .wrap { width: min(var(--max), calc(100% - 1.5rem)); }
   .lang-list { grid-template-columns: 1fr; }
+  .avatar { width: 80px; height: 80px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
@@ -272,3 +275,49 @@ section { padding: 3.4rem 0; }
   body { background: #fff; }
   .resume-frame { box-shadow: none; border: 0; padding: 0; }
 }
+
+/* Compact intro: tiny avatar, work grid leads */
+.intro {
+  padding: 1.15rem 0 0.35rem;
+}
+.intro-row {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 32%;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(27, 23, 20, 0.1);
+  border: 3px solid var(--paper);
+}
+.intro h1 {
+  font-size: clamp(1.55rem, 3vw, 2.05rem);
+  margin: 0 0 0.12rem;
+}
+.title-line {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  color: var(--ink);
+}
+.intro .lede {
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+  max-width: 40rem;
+}
+.intro-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+.intro-contact a { text-decoration: none; }
+.intro-contact a:hover { text-decoration: underline; }
+section.work-first { padding: 1rem 0 2.4rem; }
+section.work-first .section-intro { margin-bottom: 1rem; }
